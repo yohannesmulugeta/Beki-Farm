@@ -33,7 +33,7 @@ npm run build
 
 | Module | Behavior |
 | --- | --- |
-| Overview | Derived operational metrics, monthly activity with date range, farmer status, location distribution, visits, collections, inventory alerts, settlement balances, and recent activity |
+| Overview | Compact operational totals, follow-up and collection queues, settlement and stock exception tables, expandable monthly totals, location counts, and activity log |
 | Farmer Management | Register, edit, archive, search, status filters, sortable/paginated registry, CSV, profile tabs, fictional documents and agreements, training, A4 profile |
 | Resource Distribution | Multiple resource lines, draft/confirm/cancel, store-level availability, atomic posting, stock checks, cycle creation, reversal ledger, A4 receipt |
 | Farmer Monitoring | Visit records, editing, observations, officer assignment, cycle linking, follow-up dates, overdue alerts, readiness, A4 monitoring report |
@@ -52,11 +52,11 @@ Settings can reset this browser to the original samples. Reset has an explicit c
 - `src/domain.test.ts`: critical operational and persistence tests.
 - `dataService` is the replacement point for a future backend. `transact` clones the full state and completes operational changes and stock movements together. Browser persistence is written before visible state changes.
 - Units are never combined into an all-stock total. Rejected birds never increase stock. Monitoring estimates never change stock.
-- Charts use accessible CSS graphics generated from current records, avoiding an extra chart dependency. Plain CSS supplies the component styling.
+- The overview uses semantic tables and expandable monthly summaries, with values derived from current records. System fonts, flat controls, and compact registers provide a conventional ERP interface.
 
 ## Presentation walkthrough
 
-1. Open Overview and choose **Open presentation farmer** for Almaz Kebede (`FRM-001`).
+1. Open Farmer Management and choose Almaz Kebede (`FRM-001`) to review the sample workflow.
 2. Check the completed training and fictional agreement under Documents & agreement.
 3. Review `DST-001`: 500 chicks and 600 kg starter feed, confirmed from Bishoftu Central Store.
 4. Review monitoring and `COL-001`: 470 delivered, 460 accepted, 10 rejected, 920 kg accepted weight.

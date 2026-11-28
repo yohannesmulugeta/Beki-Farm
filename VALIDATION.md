@@ -32,3 +32,9 @@ CSV generation and download controls are implemented. The browser automation dow
 ## Scope
 
 This is a browser-local demonstration, with fictional data and simulated payments. It has no production authentication, backend, shared storage, or real payment processing. Settlement prices, authorized deductions, financing, and ownership policies still require client confirmation. The cleaned logo derivative is used in the app, with separate smaller web and favicon assets.
+
+## Operational interface redesign — 28 November 2026
+
+Removed the illustrated hero, promotional slogans, decorative dashboard charts, avatar initials, external display fonts, gradients, and decorative shadows. Replaced the overview with a compact totals register, follow-up and collection tables, outstanding settlements, stock exceptions, recent receipts, and expandable monthly/location and activity summaries. Farmer links still open the profile, and existing transaction workflows are retained. Shared controls use flatter borders, tighter table rows, system typography, and stronger text contrast.
+
+The user computer connection was lost during local validation. This revision is validated by the repository's quality-check and deployment workflow. A fresh desktop/mobile browser visual review could not be completed during this revision. Earlier browser results above describe the preceding interface and should not be treated as a visual review of this redesign.
