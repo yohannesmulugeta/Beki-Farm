@@ -91,3 +91,7 @@ The expected URL is not evidence of a successful deployment. Confirm the workflo
 ## Production roadmap
 
 Confirm requirements and commercial rules; select a backend; implement employee authentication and role-based authorization; move validation/posting into database transactions; add secure document storage, backups, audit permissions, concurrency controls, approved payment reversal rules, localization, acceptance tests, and production operations documentation.
+
+## Interface refinement
+
+Forms group related fields into named sections. Collection and monitoring forms start with the farmer and cycle. Dialog headers and action bars stay visible while scrolling. Numeric register columns align to the right; panels, borders, status labels, and spacing use consistent styling. This is an interface update with no authentication changes.

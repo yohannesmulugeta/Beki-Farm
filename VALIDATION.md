@@ -38,3 +38,13 @@ This is a browser-local demonstration, with fictional data and simulated payment
 Removed the illustrated hero, promotional slogans, decorative dashboard charts, avatar initials, external display fonts, gradients, and decorative shadows. Replaced the overview with a compact totals register, follow-up and collection tables, outstanding settlements, stock exceptions, recent receipts, and expandable monthly/location and activity summaries. Farmer links still open the profile, and existing transaction workflows are retained. Shared controls use flatter borders, tighter table rows, system typography, and stronger text contrast.
 
 The user computer connection was lost during local validation. This revision is validated by the repository's quality-check and deployment workflow. A fresh desktop/mobile browser visual review could not be completed during this revision. Earlier browser results above describe the preceding interface and should not be treated as a visual review of this redesign.
+
+## Form and visual refinement — 28 November 2026
+
+- Strict type checking, unused-symbol checks, all 15 existing business tests, and the production build passed locally.
+- Reviewed the production preview in Brave on desktop and at a 390 x 844 mobile viewport.
+- Confirmed collection and monitoring forms place farmer/cycle fields first, group related fields, and preserve their saved values and dependent cycle choices.
+- Verified the collection action bar remains visible while scrolling on desktop and mobile. At 390px, the page width stayed at 390px with no horizontal page overflow.
+- Saved a fictional local collection draft containing 40 delivered birds, 38 accepted, 2 rejected, and 76 kg accepted weight; the record appeared with Draft status. No receiving confirmation was performed for this test.
+- Reviewed the grouped farmer registration sections and the dashboard, including corrected alert wording, quieter borders, numeric alignment, and more readable text.
+- No login, authentication, database, pricing, or stock-posting rules were added or changed.
