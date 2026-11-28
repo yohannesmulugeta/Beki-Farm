@@ -86,7 +86,7 @@ The expected URL is not evidence of a successful deployment. Confirm the workflo
 - No sales, payroll, loans, manufacturing, purchasing, dispatch, farmer portal, daily production, or real payments.
 - Paid settlements cannot be cancelled because no payment-reversal policy is approved.
 - The initial interface is English. Dates use ISO records and Ethiopia-aware current dates; currency is ETB. Dictionaries can be extracted when a full Amharic translation is commissioned.
-- The application currently has a temporary bird brand mark. The supplied official logo still needs its exact asset to be installed and visually verified.
+- The app uses a cleaned white-background derivative of the supplied logo. The original supplied image remains the source reference; this derivative is not a vector master.
 
 ## Production roadmap
 
